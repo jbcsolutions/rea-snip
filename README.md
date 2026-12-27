@@ -63,7 +63,7 @@ you need Windows 10 or 11 and [Python 3.10+](https://www.python.org/downloads/).
 ```
 git clone https://github.com/jbcsolutions/rea-snip
 cd rea-snip
-setup.bat
+.\setup.bat
 ```
 
 no git? hit the green **Code** button, download the zip, unzip it, double-click `setup.bat`.
