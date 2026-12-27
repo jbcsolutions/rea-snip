@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local secrets & user state
+.env
+.env.*
+!.env.example
+config.json
+captures/
+
+# Build / release outputs
+REA-Snip.exe
+dist/
+*.zip
+*.log
+tests/fixtures/*.png
+tests/fixtures/*.wav
+tests/fixtures/*.json
